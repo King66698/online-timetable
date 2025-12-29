@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Timetable</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>My Timetable</h2>
+<p id="userEmail"></p>
+
+<button onclick="logout()">Logout</button>
+
+<hr>
+
+<h3>Add Class</h3>
+
+<input type="text" id="day" placeholder="Day (Monday)">
+<input type="time" id="time">
+<input type="text" id="subject" placeholder="Subject">
+<input type="text" id="room" placeholder="Room">
+<button onclick="addClass()">Add Class</button>
+
+<hr>
+
+<h3>My Schedule</h3>
+<div id="timetable"></div>
+
+<script type="module" src="firebase.js"></script>
+<script type="module" src="dashboard.js"></script>
+
+</body>
+</html>

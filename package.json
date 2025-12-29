@@ -1,0 +1,11 @@
+{
+  "name": "online-timetable",
+  "version": "1.0.0",
+  "description": "Student timetable web app",
+  "scripts": {
+    "start": "serve ."
+  },
+  "dependencies": {
+    "serve": "^14.2.0"
+  }
+}
